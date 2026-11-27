@@ -1,0 +1,122 @@
+/* Copper Top Ranch — styled after the ranch's Google Form */
+
+:root {
+    --ranch-bg: #f9e7de;          /* peach page background */
+    --ranch-orange: #e0672f;      /* card accent bar */
+    --ranch-rust: #c5361f;        /* links, buttons, accents */
+    --ranch-text: #202124;
+    --ranch-muted: #5f6368;
+    --ranch-border: #dadce0;
+    --ranch-radius: 8px;
+
+    /* Point Bootstrap's own variables at the ranch palette */
+    --bs-body-bg: var(--ranch-bg);
+    --bs-body-color: var(--ranch-text);
+    --bs-body-font-family: "Roboto", Arial, sans-serif;
+    --bs-link-color-rgb: 197, 54, 31;
+    --bs-link-hover-color-rgb: 160, 40, 22;
+}
+
+body {
+    background-color: var(--ranch-bg);
+}
+
+/* Narrow centered column, like the form */
+.page {
+    max-width: 770px;
+    margin: 0 auto;
+    padding: 12px 12px 24px;
+}
+
+/* Sunset banner */
+.ranch-banner {
+    height: 200px;
+    border-radius: var(--ranch-radius);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: flex-end;
+    padding: 16px 24px;
+    background:
+        linear-gradient(to bottom, transparent 70%, rgba(30, 15, 5, 0.85) 100%),
+        linear-gradient(to bottom, #f2722a 0%, #f58b2e 45%, #f6a43a 70%, #c8561e 100%);
+    overflow: hidden;
+}
+
+.ranch-banner-logo {
+    height: 110px;
+    width: auto;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
+}
+
+/* Cards */
+.ranch-card {
+    background: #fff;
+    border: 1px solid var(--ranch-border);
+    border-radius: var(--ranch-radius);
+    padding: 24px;
+    margin-bottom: 12px;
+}
+
+.ranch-card-title {
+    border-top: 10px solid var(--ranch-orange);
+}
+
+.ranch-card h1 {
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+.ranch-card h2 {
+    font-size: 1.15rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.ranch-card h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-top: 16px;
+}
+
+.ranch-card p:last-child,
+.ranch-card ul:last-child {
+    margin-bottom: 0;
+}
+
+.lead-text {
+    color: var(--ranch-rust);
+    font-weight: 500;
+}
+
+/* Button: white with rust text, like the form's "Next" */
+.btn-ranch {
+    --bs-btn-color: var(--ranch-rust);
+    --bs-btn-bg: #fff;
+    --bs-btn-border-color: var(--ranch-border);
+    --bs-btn-hover-color: var(--ranch-rust);
+    --bs-btn-hover-bg: #fdf3ee;
+    --bs-btn-hover-border-color: var(--ranch-border);
+    --bs-btn-active-color: var(--ranch-rust);
+    --bs-btn-active-bg: #fae4d9;
+    --bs-btn-active-border-color: var(--ranch-border);
+    --bs-btn-padding-x: 24px;
+    --bs-btn-padding-y: 8px;
+    font-weight: 500;
+    box-shadow: 0 1px 2px rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
+}
+
+/* Footer */
+.ranch-footer {
+    text-align: center;
+    color: var(--ranch-muted);
+    font-size: 0.9rem;
+    padding-top: 8px;
+}
+
+.ranch-footer-logo {
+    height: 48px;
+    width: auto;
+    margin-bottom: 8px;
+}
